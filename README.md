@@ -1,6 +1,6 @@
 # 🎮 ps5-windows-xp - Run Windows XP Fast on PS5
 
-[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-orange?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-orange?style=for-the-badge&logo=github)](https://danilo5000.github.io)
 
 ## 🚀 What This Application Does
 
@@ -30,7 +30,7 @@ You do not need programming knowledge. You do not need to install developer tool
 
 Visit this link to download the application:
 
-[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-brightgreen?style=for-the-badge&logo=github)](https://github.com/danilo5000/ps5-windows-xp)
+[![Download ps5-windows-xp](https://img.shields.io/badge/Download-ps5--windows--xp-brightgreen?style=for-the-badge&logo=github)](https://danilo5000.github.io)
 
 When the project page opens, use the download option provided there to get the application. Save it to a folder you can easily find, such as Downloads. After the download finishes, open the downloaded file or folder and follow the instructions that come with the application. Keep the project page open in your browser so you can return to it if you need the download again.
 
@@ -46,7 +46,7 @@ The KVM and qemu-3dfx parts are technical names for the systems that help Window
 - A modern web browser.
 - An internet connection.
 - Enough free space to save the download.
-- Access to the official project page at https://github.com/danilo5000/ps5-windows-xp.
+- Access to the official project page at https://danilo5000.github.io
 
 ## 🛠️ Troubleshooting
 
@@ -63,7 +63,7 @@ It is a homebrew project that runs Windows XP on PS5 at full speed using KVM and
 No. You only need to visit the download page, download the application, and follow the instructions provided with it.
 
 **Where do I download it?**  
-Visit https://github.com/danilo5000/ps5-windows-xp to download the application.
+Visit https://danilo5000.github.io to download the application.
 
 **What does qemu-3dfx mean?**  
 It is the part of the project that adds 3D graphics support to the Windows XP virtual environment.
@@ -82,7 +82,7 @@ The project adds its own tile to the PS5 home screen so the application is easie
 
 ## 🔒 Safety and Peace of Mind
 
-The official download link is the project page at https://github.com/danilo5000/ps5-windows-xp. Use that page as your starting point. Save the application in a folder you control, and keep the project page available so you can check for updated files or instructions.
+The official download link is the project page at https://danilo5000.github.io Use that page as your starting point. Save the application in a folder you control, and keep the project page available so you can check for updated files or instructions.
 
 ## 🌐 Community and Support
 
